@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>login page</title>
+     <style>
+        body{
+            background-color: rgb(76, 8, 57);
+            font-family: 'Times New Roman', Times, serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            
+
+        }
+       
+        .board {
+            background-color: rgb(243, 129, 208);
+            width: 400px;
+padding: 30px;
+border: 3px solid #333;
+border-radius: 15px;
+box-shadow: #333;
+
+}
+
+h2 {
+    text-align: center;
+color: #333;
+
+
+
+}
+label {
+    display: block;
+margin-top: 15px;
+
+}
+input {
+width: 100%;
+padding: 10px;
+margin-top: 5px;
+box-sizing: border-box;
+border: 1px solid gray;
+border-radius: 5px;
+
+}
+button {
+width: 100%;
+padding: 12px;
+margin-top: 20px;
+background-color: #f10808;
+color: white;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+
+}
+button :hover {
+background-color: #e72424;
+
+}
+.site-title{
+color: rgb(239, 148, 216);
+position: fixed;
+top: 10px;
+right: -250px;
+white-space: nowrap;
+font-size: 30px;
+animation: marquee 4s linear infinite;
+
+
+}
+@keyframes marquee  {
+    form{
+right: -250px;
+
+    }
+to {
+    right: 100%;
+
+}
+    
+}
+
+     </style>
+    </head>
+    <body>
+        <h1 class="site-title">❤Bngoze heart❤</h1>
+<div class="board">
+    <h2>login form</h2>
+    <form action="home.html" nethod="get">
+<label>Username:</label>
+<input type="text" placeholder="Enter Username" required>
+<br><br>
+
+<label>password:</label>
+<input type="password" placeholder="Enter password" required>
+ <br><br>
+<button type="submit">login</button>
+
+    </form>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </body>
+</html>
